@@ -1,4 +1,4 @@
-# Plantilla del README del proyecto 2610
+# Plantilla del README del proyecto 2710
 
 # Nombre de la Aplicación
 
@@ -123,7 +123,6 @@ project-name/
 - Docker y Docker Compose
 - Git
 - Java 17+
-- Python 3.10+
 
 ## Clonar el repositorio
 ```text
